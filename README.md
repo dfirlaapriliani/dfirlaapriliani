@@ -1,161 +1,211 @@
-<table align="center" cellspacing="0" cellpadding="0" style="border: none;">
-  <tr>
-    <td style="border: none;">
-      <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="200" alt="Woman coding" />
-    </td>
-    <td style="border: none; padding-left: 20px;">
-      <h1 align="left">Hi, I'm D Firla Apriliani! 👋</h1>
-      <img 
-        src="https://readme-typing-svg.demolab.com?font=Caveat&size=30&pause=1000&color=E27EFF&center=false&vCenter=true&width=350&lines=Front-End+Developer;Software+Engineer;Creative+UI%2FUX+Designer" 
-        alt="Typing SVG" 
-      />
-      <p>
-        <em>
-          I'm a passionate <strong>Front-End Developer</strong> and 
-          <strong>Software Engineer</strong> who loves building aesthetic, responsive, 
-          and interactive web experiences.<br/>
-          Currently exploring dreamy UI/UX and smooth frontend interactions 
-          to make user experiences unforgettable 💜✨
-        </em>
-      </p>
-    </td>
-  </tr>
-</table>
 
----
+<!--
+  D FIRLA APRILIANI | GITHUB PROFILE
+  Theme: Midnight Purple
+-->
 
-# 🧑‍💻 About Me  
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/codeigniter/codeigniter-plain.svg" width="20"/> Passionate **Front-End Developer** & **Software Engineer**  
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="20"/> Specialized in **modern UI/UX**, **3D Web Design**, and **Glassmorphism**  
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="20"/> Always learning new **tech stacks** and interactive web trends  
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="20"/> Currently: Building projects that are aesthetic yet useful  
-✨ Fun fact: *I treat every pixel like royalty*  
+<div align="center">
 
----
+<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:090B1A,45:35205F,100:9B5DE5&text=D%20Firla%20Apriliani&fontColor=FFFFFF&fontSize=48&fontAlignY=42&desc=Building%20ideas%20into%20digital%20experiences.&descSize=15&descAlignY=62&animation=fadeIn" width="100%"/>
 
-# ⚡ Tech Stack  
-<details>
-<summary>👩‍💻 Click to see my tech stack</summary>
 <br/>
 
-### Frontend  
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/svelte/svelte-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="50"/>  
+<a href="https://github.com/dfirlaapriliani">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=B994FF&center=true&vCenter=true&width=550&lines=Hello%2C+I'm+Firla+%F0%9F%91%8B;Informatics+Engineering+Student;Full-Stack+Web+Developer;Turning+ideas+into+real+projects." alt="Typing SVG"/>
+</a>
 
-### Backend  
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="50" alt="Laravel"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rails/rails-original-wordmark.svg" width="50"/>  
+<br/><br/>
 
-### Mobile  
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" width="50"/>  
+<a href="https://dfirlaaprilia.netlify.app/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-9B5DE5?style=for-the-badge&logo=firefox-browser&logoColor=white"/>
+</a>
+<a href="https://github.com/dfirlaapriliani">
+  <img src="https://img.shields.io/badge/GITHUB-171729?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="mailto:dzereeanacella@gmail.com">
+  <img src="https://img.shields.io/badge/CONTACT-B994FF?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-### Database  
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="50"/>  
+<br/><br/>
 
-### Cloud & DevOps  
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="50"/> 
-<!-- AWS dari Simple Icons -->
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/amazonaws.svg" width="50" alt="AWS"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="50"/>  
+<img src="https://komarev.com/ghpvc/?username=dfirlaapriliani&style=flat-square&color=9B5DE5&label=PROFILE+VIEWS"/>
 
-### Languages  
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" width="50" alt="Rust"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scala/scala-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/haskell/haskell-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/elixir/elixir-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" width="50"/>  
-
-### Tools  
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/notion/notion-original.svg" width="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/slack/slack-original.svg" width="50"/>  
-
-</details>
+</div>
 
 ---
 
-# 📊 GitHub Analytics  
-<p align="center">  
-  <img src="https://github-readme-stats.vercel.app/api?username=dfirlaapriliani&show_icons=true&theme=radical&hide_border=true&count_private=true" height="170"/>  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dfirlaapriliani&layout=compact&theme=radical&hide_border=true" height="170"/>  
-</p>  
+## 01 / ABOUT ME
 
-<p align="center">  
-  <img src="https://streak-stats.demolab.com?user=dfirlaapriliani&theme=radical&hide_border=true" height="170"/>  
-</p>  
+```yaml
+name: D Firla Apriliani
+nickname: Firla
+role: Informatics Engineering Student
+university: Universitas Ibn Khaldun Bogor
+field: Informatics Engineering
 
----
+interests:
+  - Full-Stack Development
+  - Front-End Engineering
+  - UI/UX Design
+  - Software Development
+  - Artificial Intelligence
 
-# 🏆 Achievements  
-<p align="center">  
-  <img src="https://github-profile-trophy.vercel.app/?username=dfirlaapriliani&theme=dracula&row=1&column=7" />  
-</p>  
+currently:
+  - Learning and exploring new technologies
+  - Developing real-world software projects
+  - Improving my problem-solving skills
 
----
+philosophy: "Learn. Build. Break. Improve. Repeat."
+```
 
-# 🤝 Connect With Me  
-<p align="center">  
-  <a href="https://dfirlaaprilia.netlify.app/" target="_blank">  
-    <img src="https://img.shields.io/badge/Portfolio-%238A2BE2?style=for-the-badge&logo=firefox-browser&logoColor=white"/>  
-  </a>  
-  <a href="mailto:dzereeanacella@gmail.com">  
-    <img src="https://img.shields.io/badge/Gmail-%23D14836?style=for-the-badge&logo=gmail&logoColor=white"/>  
-  </a>  
-  <a href="https://www.linkedin.com/in/d-firla-apriliani-bb7260316/" target="_blank">  
-    <img src="https://img.shields.io/badge/LinkedIn-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>  
-  </a>  
-  <a href="https://github.com/dfirlaapriliani" target="_blank">  
-    <img src="https://img.shields.io/badge/GitHub-%23100000?style=for-the-badge&logo=github&logoColor=white"/>  
-  </a>  
-  <a href="https://www.instagram.com/deefacell_/" target="_blank">  
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>  
-  </a>  
-</p>  
+I'm an Informatics Engineering student who enjoys exploring the intersection of technology, creativity, and problem-solving.
+
+I love transforming ideas into functional digital products — from designing interfaces to developing backend systems.
+
+For me, every project is an opportunity to learn something new, experiment with ideas, and build something meaningful.
 
 ---
 
-# 🎨 Quote That Inspires Me  
-<p align="center">  
-  <em>"Design is not just what it looks like and feels like. Design is how it works." – Steve Jobs</em>  
-</p>  
+## 02 / TECH ARSENAL
+
+**Languages & Core Technologies**
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,php,python,c,mysql" />
+</p>
+
+**Frameworks & Development**
+
+<p>
+<img src="https://skillicons.dev/icons?i=laravel,tailwind,bootstrap,nodejs" />
+</p>
+
+**Tools & Creative Workflow**
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,canva,postman,laragon" />
+</p>
 
 ---
 
-<p align="center">🧡 Thank you for visiting my profile! Let’s create something extraordinary together! 🧡</p>
+## 03 / SELECTED PROJECTS
+
+A collection of things I've built, explored, and learned from.
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### ◈ NEXFI
+
+**Inventory & Asset Management System**
+
+A full-stack web application designed to manage inventory, asset borrowing, and administrative workflows.
+
+`Laravel` `PHP` `MySQL` `JavaScript`
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ SuaraRakyat
+
+**AI-Powered Legal Document Assistant**
+
+An AI-based project focused on helping users understand legal documents through more accessible explanations.
+
+`Google AI Studio` `AI` `Cloud Run`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ Adistana
+
+**Library Management System**
+
+A web-based library application with administrative and borrower functionality.
+
+`Laravel` `MySQL` `PHP`
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ SIP-SARPRAS
+
+**School Inventory Management**
+
+A system for managing school facilities, inventory records, and borrowing activities.
+
+`PHP` `Laravel` `MySQL`
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/dfirlaapriliani?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-9B5DE5?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+## 04 / GITHUB STATISTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dfirlaapriliani&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=090B1A&title_color=B994FF&icon_color=9B5DE5&text_color=E6E1F5"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dfirlaapriliani&layout=compact&theme=midnight-purple&hide_border=true&bg_color=090B1A&title_color=B994FF&text_color=E6E1F5"/>
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=dfirlaapriliani&theme=transparent&hide_border=true&background=090B1A&stroke=9B5DE5&ring=B994FF&fire=E27EFF&currStreakLabel=B994FF&sideLabels=E6E1F5&dates=9993B0"/>
+
+</div>
+
+---
+
+## 05 / CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dfirlaapriliani&bg_color=090B1A&color=B994FF&line=9B5DE5&point=E27EFF&area=true&hide_border=true&custom_title=My%20Coding%20Journey" width="100%"/>
+
+</div>
+
+---
+
+## 06 / LET'S CONNECT
+
+<div align="center">
+
+I'm always open to learning, collaborating, and connecting with people who love building things with technology.
+
+<br/>
+
+<a href="https://dfirlaaprilia.netlify.app/">
+<img src="https://img.shields.io/badge/Website-9B5DE5?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+</a>
+<a href="mailto:dzereeanacella@gmail.com">
+<img src="https://img.shields.io/badge/Email-171729?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/d-firla-apriliani-bb7260316/">
+<img src="https://img.shields.io/badge/LinkedIn-171729?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://www.instagram.com/deefacell_/">
+<img src="https://img.shields.io/badge/Instagram-171729?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:35205F,100:090B1A&height=120&section=footer"/>
+
+**"Great things are built one line of code at a time."**
+
+<sub>Designed & crafted with curiosity by Firla 💜</sub>
+
+</div>
